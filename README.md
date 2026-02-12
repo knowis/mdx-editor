@@ -2,7 +2,7 @@
 
 ## Customization Notes
 
-This codebase is a fork of <https://github.com/mdx-editor>
+This codebase is a clone of <https://github.com/VivaaHealth/mdx-editor> thats forks <https://github.com/mdx-editor>
 
 That project has an optional dependency which introduces a licensing issue.
 
@@ -21,23 +21,8 @@ Specifically, an optional package from CodeSandbox:
 
 Due to this, we need to fork to strip that dependency.
 
-### Changes
+### Deployment Notes
 
-This codebase should mirror the existing repo until that licensing issue is resolved.
-
-Do not make arbitrary changes to this repo, since it will make it harder to reconverge.
-
-To that end, this section outlines the deliberate changes
-
-1. Remove sandpack and CodeSandbox PR: <https://github.com/VivaaHealth/mdx-editor/pull/1>
-2. Update README: <https://github.com/VivaaHealth/mdx-editor/pull/2>
-3. Adjust URLs in package.json: <https://github.com/VivaaHealth/mdx-editor/pull/3>
-4. Align to `@notable/mdx-editor` in package.json: <https://github.com/VivaaHealth/mdx-editor/pull/4>
-5. Add release notes and fix package.lock: <https://github.com/VivaaHealth/mdx-editor/pull/5>
-
-### Notable Deployment Notes
-
-<https://notable-health.atlassian.net/wiki/spaces/notabledevops/pages/3922231305/notable+mdx-editor+-+Private+NPM+Package#Steps-to-Publish>
 
 ````bash
 # Update version or manually edit package.json version field npm version prerelease --preid=notable
@@ -46,14 +31,8 @@ To that end, this section outlines the deliberate changes
 npm install --legacy-peer-deps
 npm run build
 
-# Authenticate with Artifact Registry
-npx google-artifactregistry-auth
-
 # Publish
 npm publish
-
-# Push version bump commit and tag
-git push origin notable-release --tags
 
 ## Package Notes
 
@@ -88,4 +67,4 @@ If you want to discuss ideas start a discussion in the [Discussions](https://git
 
 ## License
 
-MIT &copy; Petyo Ivanov.
+MIT &copy; knowis AG.

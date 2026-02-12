@@ -1,10 +1,10 @@
 {
-  "name": "@notable/mdx-editor",
-  "author": "Petyo Ivanov",
+  "name": "@knowis/mdx-editor",
+  "author": "Ronny Krammer",
   "homepage": "https://mdxeditor.dev/",
   "bugs": {
-    "url": "https://github.com/VivaaHealth/mdx-editor/issues",
-    "email": "petyo@virtuoso.dev"
+    "url": "https://github.com/knowis/mdx-editor/issues",
+    "email": "rkr@knowis.de"
   },
   "private": false,
   "sideEffects": [
@@ -171,7 +171,7 @@
   "packageManager": "npm@9.5.1",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/VivaaHealth/mdx-editor.git"
+    "url": "git+https://github.com/knowis/mdx-editor.git"
   },
   "release": {
     "branches": [
